@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "odoo": {
+      "command": "node",
+      "args": ["/ABSOLUTER/PFAD/ZU/odoo-mcp/server.mjs"]
+    }
+  }
+}

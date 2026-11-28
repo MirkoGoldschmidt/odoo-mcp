@@ -1,0 +1,18 @@
+{
+  "environments": {
+    "production": {
+      "url": "https://firma.odoo.com",
+      "db": "PRODUKTIV-DB-NAME",
+      "username": "api-lesen@example.com",
+      "apiKey": "API-KEY-DES-LESE-BENUTZERS",
+      "readonly": true
+    },
+    "staging": {
+      "url": "https://projekt-staging-1234567.dev.odoo.com",
+      "db": "STAGING-DB-NAME",
+      "username": "api@example.com",
+      "apiKey": "API-KEY-STAGING",
+      "readonly": false
+    }
+  }
+}

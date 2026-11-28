@@ -1,0 +1,9 @@
+# Enthält Zugangsdaten / API-Keys — niemals committen
+config.json
+
+# Lokale MCP-Serverkonfiguration (enthält absolute Pfade)
+.mcp.json
+
+__pycache__/
+*.pyc
+.DS_Store
