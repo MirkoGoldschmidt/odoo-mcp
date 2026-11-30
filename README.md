@@ -77,3 +77,7 @@ wenn das Projekt geöffnet ist:
   `config.json`. Setzt das `readonly`-Flag **nicht** durch.
 - `scripts/mcp_batch.mjs` — startet den MCP-Server und schickt viele
   Tool-Aufrufe aus einer JSON-Datei nacheinander (für Massenänderungen).
+
+## Lizenz
+
+MIT, siehe [LICENSE](LICENSE).
